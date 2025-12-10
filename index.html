@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charbel Legal | Award-Winning Attorney</title>
+    <link rel="icon" type="image/x-icon" href="https://static.photos/legal/200x200/1">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6, .font-serif {
+            font-family: 'Crimson Text', serif;
+        }
+        .bg-gradient-primary {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+        .bg-gradient-secondary {
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+        }
+        .text-primary {
+            color: #0f172a;
+        }
+        .text-secondary {
+            color: #475569;
+        }
+        .bg-primary {
+            background-color: #0f172a;
+        }
+        .bg-secondary {
+            background-color: #f1f5f9;
+        }
+        .border-primary {
+            border-color: #0f172a;
+        }
+        .hover\:bg-primary:hover {
+            background-color: #0f172a;
+        }
+        .hover\:text-primary:hover {
+            color: #0f172a;
+        }
+        .shadow-legal {
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+        }
+        .shadow-legal-hover:hover {
+            box-shadow: 0 20px 40px rgba(15, 23, 42, 0.12);
+        }
+        .transition-all-custom {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+        }
+        .section-padding {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+        @media (min-width: 768px) {
+            .section-padding {
+                padding-top: 8rem;
+                padding-bottom: 8rem;
+            }
+        }
+        .text-gradient {
+            background: linear-gradient(90deg, #0f172a 0%, #475569 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .stat-number {
+            font-size: 3.5rem;
+            line-height: 1;
+        }
+        .floating-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="text-gray-800 bg-white overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-effect py-4">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center">
+                        <i data-feather="scale" class="text-white w-5 h-5"></i>
+                    </div>
+                    <a href="#" class="text-2xl font-serif font-bold text-primary">CH<span class="text-amber-600">A</span>RBEL</a>
+                </div>
+                <div class="hidden md:flex space-x-10">
+                    <a href="#home" class="text-secondary hover:text-primary font-medium transition-colors">Home</a>
+                    <a href="#about" class="text-secondary hover:text-primary font-medium transition-colors">About</a>
+                    <a href="#services" class="text-secondary hover:text-primary font-medium transition-colors">Services</a>
+                    <a href="#cases" class="text-secondary hover:text-primary font-medium transition-colors">Cases</a>
+                    <a href="#testimonials" class="text-secondary hover:text-primary font-medium transition-colors">Testimonials</a>
+                    <a href="#contact" class="text-secondary hover:text-primary font-medium transition-colors">Contact</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#contact" class="bg-primary text-white px-6 py-2.5 rounded-full font-medium hover:bg-gray-900 transition-colors shadow-legal">
+                        Free Consultation
+                    </a>
+                    <button id="mobileMenuBtn" class="md:hidden">
+                        <i data-feather="menu" class="text-primary w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden absolute top-full left-0 w-full bg-white shadow-legal hidden">
+            <div class="container mx-auto px-6 py-6">
+                <div class="flex flex-col space-y-4">
+                    <a href="#home" class="text-secondary hover:text-primary font-medium py-2 border-b border-gray-100">Home</a>
+                    <a href="#about" class="text-secondary hover:text-primary font-medium py-2 border-b border-gray-100">About</a>
+                    <a href="#services" class="text-secondary hover:text-primary font-medium py-2 border-b border-gray-100">Services</a>
+                    <a href="#cases" class="text-secondary hover:text-primary font-medium py-2 border-b border-gray-100">Cases</a>
+                    <a href="#testimonials" class="text-secondary hover:text-primary font-medium py-2 border-b border-gray-100">Testimonials</a>
+                    <a href="#contact" class="text-secondary hover:text-primary font-medium py-2">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 md:pt-32 section-padding bg-gradient-primary relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-1/4 left-1/4 w-64 h-64 rounded-full border-2 border-white"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 rounded-full border-2 border-white"></div>
+        </div>
+        <div class="container mx-auto px-6 lg:px-12 relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <div class="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2 mb-6">
+                        <i data-feather="award" class="text-amber-400 w-4 h-4"></i>
+                        <span class="text-white text-sm">Top 1% Legal Excellence Award 2024</span>
+                    </div>
+                    <h1 class="text-4xl md:text-6xl lg:text-7xl font-serif text-white mb-6 leading-tight">
+                        Charbel<span class="text-amber-400">.</span><br>
+                        <span class="text-3xl md:text-5xl font-light">Your Strategic Legal Partner</span>
+                    </h1>
+                    <p class="text-xl text-gray-300 mb-10 max-w-2xl">
+                        With over 15 years of unparalleled expertise in corporate law and litigation, I transform complex legal challenges into decisive victories for clients worldwide.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="bg-amber-500 text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-amber-600 transition-colors shadow-lg text-center">
+                            Schedule Strategy Session
+                        </a>
+                        <a href="#cases" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white/10 transition-colors text-center">
+                            View Landmark Cases
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="relative z-10 floating-animation">
+                        <img src="https://static.photos/legal/640x360/7" alt="Charbel Professional Portrait" class="rounded-2xl shadow-legal-hover w-full h-auto">
+                    </div>
+                    <div class="absolute -top-6 -right-6 w-64 h-64 bg-amber-400/20 rounded-full blur-3xl"></div>
+                    <div class="absolute -bottom-6 -left-6 w-80 h-80 bg-blue-400/10 rounded-full blur-3xl"></div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white to-transparent"></div>
+    </section>
+
+    <!-- Stats Bar -->
+    <div class="bg-secondary py-8 relative -mt-16 z-20">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="text-center">
+                    <div class="stat-number font-serif text-primary">250+</div>
+                    <div class="text-secondary uppercase text-sm tracking-wider">Cases Won</div>
+                </div>
+                <div class="text-center">
+                    <div class="stat-number font-serif text-primary">15+</div>
+                    <div class="text-secondary uppercase text-sm tracking-wider">Years Experience</div>
+                </div>
+                <div class="text-center">
+                    <div class="stat-number font-serif text-primary">98%</div>
+                    <div class="text-secondary uppercase text-sm tracking-wider">Success Rate</div>
+                </div>
+                <div class="text-center">
+                    <div class="stat-number font-serif text-primary">50+</div>
+                    <div class="text-secondary uppercase text-sm tracking-wider">Countries Served</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding bg-white">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <div class="inline-flex items-center space-x-2 mb-6">
+                        <div class="w-2 h-8 bg-amber-500"></div>
+                        <span class="text-primary font-semibold uppercase tracking-wider">About Charbel</span>
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-serif text-primary mb-8">Crafting Legal Excellence Since 2009</h2>
+                    <p class="text-lg text-secondary mb-6">
+                        As a distinguished attorney with a global practice, I specialize in high-stakes corporate litigation, intellectual property disputes, and international arbitration. My approach combines meticulous preparation with innovative legal strategies.
+                    </p>
+                    <p class="text-lg text-secondary mb-10">
+                        I've represented Fortune 500 companies, startups, and individuals in landmark cases that have shaped legal precedents across multiple jurisdictions.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-full bg-amber-100 flex items-center justify-center">
+                                <i data-feather="check-circle" class="text-amber-600 w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary">Harvard Law Graduate</h4>
+                                <p class="text-secondary">Juris Doctor with Honors</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-full bg-amber-100 flex items-center justify-center">
+                                <i data-feather="award" class="text-amber-600 w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary">International Recognition</h4>
+                                <p class="text-secondary">Multiple Legal Excellence Awards</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="space-y-6">
+                            <div class="bg-gradient-secondary p-8 rounded-2xl shadow-legal hover:shadow-legal-hover transition-all-custom">
+                                <i data-feather="book-open" class="text-primary w-10 h-10 mb-4"></i>
+                                <h4 class="font-serif text-xl text-primary mb-2">Published Author</h4>
+                                <p class="text-secondary">3 bestselling legal strategy books</p>
+                            </div>
+                            <div class="bg-gradient-secondary p-8 rounded-2xl shadow-legal hover:shadow-legal-hover transition-all-custom">
+                                <i data-feather="globe" class="text-primary w-10 h-10 mb-4"></i>
+                                <h4 class="font-serif text-xl text-primary mb-2">Global Practice</h4>
+                                <p class="text-secondary">Admitted in 5 jurisdictions worldwide</p>
+                            </div>
+                        </div>
+                        <div class="mt-12 space-y-6">
+                            <div class="bg-gradient-secondary p-8 rounded-2xl shadow-legal hover:shadow-legal-hover transition-all-custom">
+                                <i data-feather="mic" class="text-primary w-10 h-10 mb-4"></i>
+                                <h4 class="font-serif text-xl text-primary mb-2">Keynote Speaker</h4>
+                                <p class="text-secondary">Regular speaker at global legal forums</p>
+                            </div>
+                            <div class="bg-gradient-secondary p-8 rounded-2xl shadow-legal hover:shadow-legal-hover transition-all-custom">
+                                <i data-feather="users" class="text-primary w-10 h-10 mb-4"></i>
+                                <h4 class="font-serif text-xl text-primary mb-2">Mentorship</h4>
+                                <p class="text-secondary">Trained 100+ junior attorneys</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding bg-gradient-secondary">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center space-x-2 mb-6">
+                    <div class="w-2 h-8 bg-amber-500"></div>
+                    <span class="text-primary font-semibold uppercase tracking-wider">Specialized Services</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-serif text-primary mb-6">Strategic Legal Solutions</h2>
+                <p class="text-xl text-secondary">
+                    Comprehensive legal services tailored to protect your interests and drive successful outcomes.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-legal hover:shadow-legal-hover transition-all-custom group">
+                    <div class="w-16 h-16 rounded-full bg-amber-100 flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors">
+                        <i data-feather="briefcase" class="text-amber-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl text-primary mb-4">Corporate Litigation</h3>
+                    <p class="text-secondary mb-6">High-stakes business disputes, shareholder actions, and corporate governance matters with strategic precision.</p>
+                    <a href="#contact" class="text-primary font-semibold inline-flex items-center space-x-2 group-hover:text-amber-600 transition-colors">
+                        <span>Learn More</span>
+                        <i data-feather="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-legal hover:shadow-legal-hover transition-all-custom group">
+                    <div class="w-16 h-16 rounded-full bg-amber-100 flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors">
+                        <i data-feather="shield" class="text-amber-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl text-primary mb-4">Intellectual Property</h3>
+                    <p class="text-secondary mb-6">Protection and enforcement of patents, trademarks, copyrights, and trade secrets globally.</p>
+                    <a href="#contact" class="text-primary font-semibold inline-flex items-center space-x-2 group-hover:text-amber-600 transition-colors">
+                        <span>Learn More</span>
+                        <i data-feather="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-legal hover:shadow-legal-hover transition-all-custom group">
+                    <div class="w-16 h-16 rounded-full bg-amber-100 flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors">
+                        <i data-feather="globe" class="text-amber-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl text-primary mb-4">International Arbitration</h3>
+                    <p class="text-secondary mb-6">Resolution of cross-border disputes through arbitration and mediation in major international forums.</p>
+                    <a href="#contact" class="text-primary font-semibold inline-flex items-center space-x-2 group-hover:text-amber-600 transition-colors">
+                        <span>Learn More</span>
+                        <i data-feather="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases Section -->
+    <section id="cases" class="section-padding bg-white">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center space-x-2 mb-6">
+                    <div class="w-2 h-8 bg-amber-500"></div>
+                    <span class="text-primary font-semibold uppercase tracking-wider">Landmark Cases</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-serif text-primary mb-6">Notable Victories</h2>
+                <p class="text-xl text-secondary">
+                    Selected cases that demonstrate strategic legal expertise and successful outcomes.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl mb-6">
+                        <img src="https://static.photos/legal/640x360/2" alt="Corporate Merger Case" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 text-white">
+                            <div class="text-sm font-semibold">$2.4B Settlement</div>
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-2xl text-primary mb-3">Tech Merger Antitrust Defense</h3>
+                    <p class="text-secondary">Successfully defended a major technology merger against antitrust challenges, securing regulatory approval across 15 countries.</p>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl mb-6">
+                        <img src="https://static.photos/legal/640x360/3" alt="IP Protection Case" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 text-white">
+                            <div class="text-sm font-semibold">Patent Victory</div>
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-2xl text-primary mb-3">Pharmaceutical Patent Litigation</h3>
+                    <p class="text-secondary">Won a landmark patent infringement case protecting a life-saving drug formula, setting new precedent in IP law.</p>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl mb-6">
+                        <img src="https://static.photos/legal/640x360/4" alt="International Arbitration" class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 text-white">
+                            <div class="text-sm font-semibold">ICC Arbitration</div>
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-2xl text-primary mb-3">Energy Sector Arbitration</h3>
+                    <p class="text-secondary">Secured favorable award in $500M international energy dispute through ICC arbitration in Singapore.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section-padding bg-gradient-primary relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-64 h-64 rounded-full bg-amber-400/10 blur-3xl"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 rounded-full bg-blue-400/10 blur-3xl"></div>
+        <div class="container mx-auto px-6 lg:px-12 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center space-x-2 mb-6">
+                    <div class="w-2 h-8 bg-amber-400"></div>
+                    <span class="text-white font-semibold uppercase tracking-wider">Client Testimonials</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-serif text-white mb-6">Trusted by Global Leaders</h2>
+                <p class="text-xl text-gray-300">
+                    What clients say about working with Charbel.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20">
+                    <div class="text-amber-400 text-4xl mb-4">"</div>
+                    <p class="text-gray-300 mb-6 italic">
+                        Charbel's strategic thinking turned what seemed like an impossible case into our biggest victory. His attention to detail is unparalleled.
+                    </p>
+                    <div class="flex items-center space-x-4">
+                        <img src="https://static.photos/people/200x200/1" alt="CEO" class="w-12 h-12 rounded-full">
+                        <div>
+                            <h4 class="text-white font-semibold">Sarah Johnson</h4>
+                            <p class="text-gray-400 text-sm">CEO, TechGlobal Inc.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20">
+                    <div class="text-amber-400 text-4xl mb-4">"</div>
+                    <p class="text-gray-300 mb-6 italic">
+                        Working with Charbel was transformative for our company. His international expertise saved us millions and protected our IP globally.
+                    </p>
+                    <div class="flex items-center space-x-4">
+                        <img src="https://static.photos/people/200x200/2" alt="General Counsel" class="w-12 h-12 rounded-full">
+                        <div>
+                            <h4 class="text-white font-semibold">Michael Chen</h4>
+                            <p class="text-gray-400 text-sm">General Counsel, PharmaCorp</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20">
+                    <div class="text-amber-400 text-4xl mb-4">"</div>
+                    <p class="text-gray-300 mb-6 italic">
+                        The most brilliant legal mind I've ever worked with. Charbel doesn't just practice law—he masters it.
+                    </p>
+                    <div class="flex items-center space-x-4">
+                        <img src="https://static.photos/people/200x200/3" alt="Board Member" class="w-12 h-12 rounded-full">
+                        <div>
+                            <h4 class="text-white font-semibold">Robert Williams</h4>
+                            <p class="text-gray-400 text-sm">Board Member, Fortune 500</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-white">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-16">
+                    <div>
+                        <div class="inline-flex items-center space-x-2 mb-6">
+                            <div class="w-2 h-8 bg-amber-500"></div>
+                            <span class="text-primary font-semibold uppercase tracking-wider">Contact</span>
+                        </div>
+                        <h2 class="text-4xl md:text-5xl font-serif text-primary mb-6">Let's Discuss Your Case</h2>
+                        <p class="text-xl text-secondary mb-10">
+                            Schedule a confidential consultation to explore your legal options and develop a winning strategy.
+                        </p>
+                        <div class="space-y-8">
+                            <div class="flex items-center space-x-6">
+                                <div class="w-14 h-14 rounded-full bg-amber-100 flex items-center justify-center">
+                                    <i data-feather="mail" class="text-amber-600 w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-serif text-xl text-primary">Email</h4>
+                                    <p class="text-secondary">charbel@legal-luminary.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-6">
+                                <div class="w-14 h-14 rounded-full bg-amber-100 flex items-center justify-center">
+                                    <i data-feather="phone" class="text-amber-600 w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-serif text-xl text-primary">Phone</h4>
+                                    <p class="text-secondary">+1 (555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-6">
+                                <div class="w-14 h-14 rounded-full bg-amber-100 flex items-center justify-center">
+                                    <i data-feather="map-pin" class="text-amber-600 w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-serif text-xl text-primary">Office</h4>
+                                    <p class="text-secondary">123 Legal District<br>New York, NY 10001</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-gradient-secondary p-8 rounded-2xl shadow-legal">
+                        <h3 class="font-serif text-3xl text-primary mb-8">Schedule Consultation</h3>
+                        <form id="contactForm" class="space-y-6">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-primary font-medium mb-2">First Name</label>
+                                    <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition-all" placeholder="John">
+                                </div>
+                                <div>
+                                    <label class="block text-primary font-medium mb-2">Last Name</label>
+                                    <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition-all" placeholder="Doe">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-primary font-medium mb-2">Email</label>
+                                <input type="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition-all" placeholder="john@example.com">
+                            </div>
+                            <div>
+                                <label class="block text-primary font-medium mb-2">Phone</label>
+                                <input type="tel" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition-all" placeholder="+1 (555) 123-4567">
+                            </div>
+                            <div>
+                                <label class="block text-primary font-medium mb-2">Case Type</label>
+                                <select class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition-all">
+                                    <option value="">Select case type</option>
+                                    <option value="corporate">Corporate Litigation</option>
+                                    <option value="ip">Intellectual Property</option>
+                                    <option value="arbitration">International Arbitration</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-primary font-medium mb-2">Message</label>
+                                <textarea rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition-all" placeholder="Brief description of your legal matter..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-primary text-white py-4 rounded-lg font-semibold text-lg hover:bg-gray-900 transition-colors">
+                                Request Consultation
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-12">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center">
+                            <i data-feather="scale" class="text-white w-5 h-5"></i>
+                        </div>
+                        <span class="text-2xl font-serif font-bold">CH<span class="text-amber-400">A</span>RBEL</span>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        Strategic legal counsel for complex challenges and landmark victories.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-amber-500 transition-colors">
+                            <i data-feather="linkedin" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-amber-500 transition-colors">
+                            <i data-feather="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-amber-500 transition-colors">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-serif text-xl mb-6">Practice Areas</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#services" class="text-gray-400 hover:text-amber-400 transition-colors">Corporate Litigation</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-amber-400 transition-colors">Intellectual Property</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-amber-400 transition-colors">International Arbitration</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-amber-400 transition-colors">Mergers & Acquisitions</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif text-xl mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-amber-400 transition-colors">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-amber-400 transition-colors">About</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-amber-400 transition-colors">Services</a></li>
+                        <li><a href="#cases" class="text-gray-400 hover:text-amber-400 transition-colors">Cases</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif text-xl mb-6">Stay Updated</h4>
+                    <p class="text-gray-400 mb-4">Subscribe to receive legal insights and updates.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email" class="flex-1 px-4 py-3 rounded-l-lg bg-gray-800 text-white outline-none">
+                        <button class="bg-amber-500 px-6 rounded-r-lg hover:bg-amber-600 transition-colors">
+                            <i data-feather="send" class="w-5 h-5"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2024 Charbel Legal Luminary. All rights reserved. This is a sample website for demonstration purposes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-8 right-8 w-12 h-12 bg-amber-500 text-white rounded-full shadow-lg hover:bg-amber-600 transition-colors hidden">
+        <i data-feather="arrow-up" class="w-5 h-5 mx-auto"></i>
+    </button>
+
+    <script>
+        // Initialize Feather Icons
+        feather.replace();
+        
+        // Mobile Menu Toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        });
+        
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const menu = document.getElementById('mobileMenu');
+            const menuBtn = document.getElementById('mobileMenuBtn');
+            if (!menu.contains(event.target) && !menuBtn.contains(event.target)) {
+                menu.classList.add('hidden');
+            }
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('mobileMenu').classList.add('hidden');
+                }
+            });
+        });
+        
+        // Back to Top Button
+        const backToTopBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                backToTopBtn.classList.remove('hidden');
+            } else {
+                backToTopBtn.classList.add('hidden');
+            }
+        });
+        
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your consultation request. Charbel will contact you within 24 hours.');
+            this.reset();
+        });
+        
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all sections for fade-in animation
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+        
+        // Parallax effect for hero section
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const heroSection = document.querySelector('#home');
+            if (heroSection) {
+                const rate = scrolled * -0.5;
+                heroSection.style.transform = `translateY(${rate}px)`;
+            }
+        });
+</body>
+</html>
